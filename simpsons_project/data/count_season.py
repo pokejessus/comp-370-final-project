@@ -1,5 +1,9 @@
 from pathlib import Path
 import pandas as pd
+"""
+This is to count which episode are in which seasons
+"""
+
 
 DATA_DIR = Path("simpsons_project/data")
 episodes = pd.read_csv(DATA_DIR / "raw/csv/episodes.csv", low_memory=False)
