@@ -15,6 +15,6 @@ Responses:
 
 5. Everyday Conversation: These lines are mostly short, casual remarks from everyday interactions: greetings, small talk, quick reactions and jokes, and offhand comments about the people, objects, places or plans around the speaker, such as a home, the TV or an outing. They often take the form of simple requests, agreements, mild complaints or invitations, and they read as light, informal chatter rather than serious or plot-heavy dialogue.
 
-6. Conflic Saftey: These lines mostly involve danger, harm and confrontation: characters threaten violence or punishment, plead for help or mercy, react with fear to perilous situations like poisonous fumes, fire or injury, and talk about crime, death and getting rid of or escaping from someone. Many are angry orders, insults or warnings meant to intimidate, punish or protect someone.
+6. Conflic/Saftey: These lines mostly involve danger, harm and confrontation: characters threaten violence or punishment, plead for help or mercy, react with fear to perilous situations like poisonous fumes, fire or injury, and talk about crime, death and getting rid of or escaping from someone. Many are angry orders, insults or warnings meant to intimidate, punish or protect someone.
 
 7. Business/Finance: These lines are mostly about money and work: bosses hiring, firing, promoting or cutting the pay of employees, and business owners worrying about prices, tips, debts and deals. Much of it comes from running a business like a plant or a bar, often from a greedy or cheapskate point of view.
