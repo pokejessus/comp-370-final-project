@@ -1,0 +1,71 @@
+topic,rank,word,score
+Business/Finance,1,ba,17.51
+Business/Finance,2,job,11.27
+Business/Finance,3,fired,7.78
+Business/Finance,4,moving,7.78
+Business/Finance,5,business,7.52
+Business/Finance,6,plant,6.26
+Business/Finance,7,which,6.26
+Business/Finance,8,card,6.26
+Business/Finance,9,million,5.93
+Business/Finance,10,dollar,5.84
+Conflict/Safety,1,la,8.77
+Conflict/Safety,2,steal,7.78
+Conflict/Safety,3,kill,7.78
+Conflict/Safety,4,crime,7.78
+Conflict/Safety,5,police,6.26
+Conflict/Safety,6,neighbors,5.84
+Conflict/Safety,7,bones,5.84
+Conflict/Safety,8,wake,5.84
+Conflict/Safety,9,fight,5.84
+Conflict/Safety,10,guilty,5.84
+Everyday Conversation,1,heh,6.78
+Everyday Conversation,2,leavin',5.84
+Everyday Conversation,3,bat,5.84
+Everyday Conversation,4,nope,5.84
+Everyday Conversation,5,o'problem,5.84
+Everyday Conversation,6,gravel,5.84
+Everyday Conversation,7,sounds,5.08
+Everyday Conversation,8,door,5.01
+Everyday Conversation,9,course,4.48
+Everyday Conversation,10,rumpus,3.89
+Food,1,egg,5.84
+Food,2,lobby,5.84
+Food,3,cookies,3.89
+Food,4,apples,3.89
+Food,5,kick,3.89
+Food,6,heels,3.89
+Food,7,indulge,3.89
+Food,8,cider,3.89
+Food,9,makes,3.89
+Food,10,black,2.51
+Religion/Faith,1,church,10.02
+Religion/Faith,2,reverend,5.93
+Religion/Faith,3,christian,5.84
+Religion/Faith,4,lord,5.04
+Religion/Faith,5,abstinence,3.89
+Religion/Faith,6,sacred,3.89
+Religion/Faith,7,dandy,3.89
+Religion/Faith,8,prayer,3.89
+Religion/Faith,9,sinners,3.89
+Religion/Faith,10,skyyype,3.89
+School/Education,1,school,17.35
+School/Education,2,elementary,13.62
+School/Education,3,students,11.27
+School/Education,4,children,11.01
+School/Education,5,principal's,7.78
+School/Education,6,student,7.78
+School/Education,7,principal,7.78
+School/Education,8,teach,7.78
+School/Education,9,test,6.26
+School/Education,10,class,6.26
+Social Life,1,marge,11.01
+Social Life,2,mother,9.32
+Social Life,3,birthday,7.78
+Social Life,4,along,6.26
+Social Life,5,woman,6.26
+Social Life,6,edna,6.26
+Social Life,7,whoa,6.26
+Social Life,8,friend,5.93
+Social Life,9,bobo,5.84
+Social Life,10,saturday,5.84

@@ -1,17 +1,10 @@
 import pandas as pd
-import numpy as np
 import re
 from collections import Counter
 import math
+import os
 
-df = pd.read_csv("data/processed/annotation_dataset_shuffled.csv")
-
-# ---- TEMPORARY: fake topics for testing. DELETE once real annotations exist ----
-topics = ["Religion/Faith", "Social Life", "Conflict/Safety", "Everyday Conversation",
-          "School/Education", "Food", "Business/Finance"]
-rng = np.random.default_rng(42)            # random number generator; 42 = fixed seed so results repeat
-df["topic"] = rng.choice(topics, size=len(df))   # give every row a random topic
-# ---------------------------------------------------------------------------------
+df = pd.read_csv("data/processed/annotated_dataset.csv")
 
 # Overall: what share of all 1,400 lines falls in each topic?
 print((df["topic"].value_counts(normalize=True) * 100).round(1))
@@ -23,6 +16,14 @@ print(counts)
 # Per character: percentage of that character's lines in each topic (each row adds to 100)
 percent = pd.crosstab(df["character"], df["topic"], normalize="index") * 100
 print(percent.round(1))
+
+# ---------- Save the distribution tables ----------
+os.makedirs("results", exist_ok=True)
+
+overall = (df["topic"].value_counts(normalize=True) * 100).round(1)
+overall.to_csv("results/topic_distribution_overall.csv")
+counts.to_csv("results/character_topic_counts.csv")
+percent.round(1).to_csv("results/character_topic_percent.csv")
 
 # ---------- TF-IDF part 1: count words per topic ----------
 
@@ -51,6 +52,7 @@ topics_containing = Counter()
 for counter in word_counts.values():
     topics_containing.update(counter.keys())   # .keys() = each distinct word, counted once per topic
 
+tfidf_rows = []
 top_words = {}
 for topic, counter in word_counts.items():
     scores = {}
@@ -59,4 +61,15 @@ for topic, counter in word_counts.items():
         scores[word] = tf * idf
     top10 = sorted(scores, key=scores.get, reverse=True)[:10]
     top_words[topic] = top10
+    for rank, w in enumerate(top10, start=1):
+        tfidf_rows.append({"topic": topic, "rank": rank, "word": w, "score": round(scores[w], 2)})
     print(topic, [(w, round(scores[w], 2)) for w in top10])
+tfidf_df = pd.DataFrame(tfidf_rows)
+tfidf_df.to_csv("results/tfidf_top10.csv", index=False)
+
+# ---------- Save everything into one Excel file, one table per tab ----------
+with pd.ExcelWriter("results/analysis_results.xlsx") as writer:
+    overall.to_excel(writer, sheet_name="Overall distribution")
+    counts.to_excel(writer, sheet_name="Counts by character")
+    percent.round(1).to_excel(writer, sheet_name="Percent by character")
+    tfidf_df.to_excel(writer, sheet_name="TF-IDF top 10", index=False)
