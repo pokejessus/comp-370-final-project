@@ -4,6 +4,18 @@ from collections import Counter
 import math
 import os
 
+FILLER_WORDS = {
+    "oh", "ohh", "ohhh",
+    "uh", "um", "umm", "er",
+    "ah", "ahhh", "eh", "huh",
+    "ooh", "oooh", "ooo", "oo",
+    "hm", "hmm", "hmmm", "mmm", "mmmm",
+    "heh", "ho",
+    "ugh", "aieeee", "d'oh", "wha",
+    "ba", "la", "doo", "dee", "da", "de", 
+    "heh", "ho", "whoa",
+}
+
 df = pd.read_csv("data/processed/annotated_dataset.csv")
 
 # Overall: what share of all 1,400 lines falls in each topic?
@@ -29,7 +41,9 @@ percent.round(1).to_csv("results/character_topic_percent.csv")
 
 def tokenize(text):
     # lowercase the line, then pull out every run of letters/apostrophes as a word
-    return re.findall(r"[a-z']+", text.lower())
+    words = re.findall(r"[a-z']+", text.lower())
+    # drop interjections / vocal sounds (see FILLER_WORDS at the top)
+    return [w for w in words if w not in FILLER_WORDS]
 
 word_counts = {}                                  # will map topic -> word counts
 for topic, group in df.groupby("topic"):          # loop over the lines one topic at a time

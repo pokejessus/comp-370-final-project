@@ -1,34 +1,34 @@
 topic,rank,word,score
-Business/Finance,1,ba,17.51
-Business/Finance,2,job,11.27
-Business/Finance,3,fired,7.78
-Business/Finance,4,moving,7.78
-Business/Finance,5,business,7.52
-Business/Finance,6,plant,6.26
-Business/Finance,7,which,6.26
-Business/Finance,8,card,6.26
-Business/Finance,9,million,5.93
-Business/Finance,10,dollar,5.84
-Conflict/Safety,1,la,8.77
-Conflict/Safety,2,steal,7.78
-Conflict/Safety,3,kill,7.78
-Conflict/Safety,4,crime,7.78
-Conflict/Safety,5,police,6.26
-Conflict/Safety,6,neighbors,5.84
-Conflict/Safety,7,bones,5.84
-Conflict/Safety,8,wake,5.84
-Conflict/Safety,9,fight,5.84
-Conflict/Safety,10,guilty,5.84
-Everyday Conversation,1,heh,6.78
-Everyday Conversation,2,leavin',5.84
-Everyday Conversation,3,bat,5.84
-Everyday Conversation,4,nope,5.84
-Everyday Conversation,5,o'problem,5.84
-Everyday Conversation,6,gravel,5.84
-Everyday Conversation,7,sounds,5.08
-Everyday Conversation,8,door,5.01
-Everyday Conversation,9,course,4.48
-Everyday Conversation,10,rumpus,3.89
+Business/Finance,1,job,11.27
+Business/Finance,2,fired,7.78
+Business/Finance,3,moving,7.78
+Business/Finance,4,business,7.52
+Business/Finance,5,plant,6.26
+Business/Finance,6,which,6.26
+Business/Finance,7,card,6.26
+Business/Finance,8,million,5.93
+Business/Finance,9,dollar,5.84
+Business/Finance,10,against,5.84
+Conflict/Safety,1,steal,7.78
+Conflict/Safety,2,kill,7.78
+Conflict/Safety,3,crime,7.78
+Conflict/Safety,4,police,6.26
+Conflict/Safety,5,neighbors,5.84
+Conflict/Safety,6,bones,5.84
+Conflict/Safety,7,wake,5.84
+Conflict/Safety,8,fight,5.84
+Conflict/Safety,9,guilty,5.84
+Conflict/Safety,10,breathe,5.84
+Everyday Conversation,1,leavin',5.84
+Everyday Conversation,2,bat,5.84
+Everyday Conversation,3,nope,5.84
+Everyday Conversation,4,o'problem,5.84
+Everyday Conversation,5,gravel,5.84
+Everyday Conversation,6,sounds,5.08
+Everyday Conversation,7,door,5.01
+Everyday Conversation,8,course,4.48
+Everyday Conversation,9,rumpus,3.89
+Everyday Conversation,10,dank,3.89
 Food,1,egg,5.84
 Food,2,lobby,5.84
 Food,3,cookies,3.89
@@ -65,7 +65,7 @@ Social Life,3,birthday,7.78
 Social Life,4,along,6.26
 Social Life,5,woman,6.26
 Social Life,6,edna,6.26
-Social Life,7,whoa,6.26
-Social Life,8,friend,5.93
-Social Life,9,bobo,5.84
-Social Life,10,saturday,5.84
+Social Life,7,friend,5.93
+Social Life,8,bobo,5.84
+Social Life,9,saturday,5.84
+Social Life,10,silly,5.84
