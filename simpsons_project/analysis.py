@@ -87,3 +87,11 @@ with pd.ExcelWriter("results/analysis_results.xlsx") as writer:
     counts.to_excel(writer, sheet_name="Counts by character")
     percent.round(1).to_excel(writer, sheet_name="Percent by character")
     tfidf_df.to_excel(writer, sheet_name="TF-IDF top 10", index=False)
+
+# ---------- Save each topic's lines for the LLM summaries ----------
+os.makedirs("results/topic_lines", exist_ok=True)
+for topic, group in df.groupby("topic"):
+    filename = topic.replace("/", "_") + ".txt"
+    with open(f"results/topic_lines/{filename}", "w", encoding="utf-8") as f:
+        f.write("\n".join(group["dialogue"]))
+    print("saved", filename, len(group))
