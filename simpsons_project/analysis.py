@@ -27,6 +27,11 @@ print(counts)
 
 # Per character: percentage of that character's lines in each topic (each row adds to 100)
 percent = pd.crosstab(df["character"], df["topic"], normalize="index") * 100
+
+# Per topic: percentage of that topic's lines that come from each character (each column adds to 100)
+topic_share = pd.crosstab(df["character"], df["topic"], normalize="columns") * 100
+
+print(topic_share.round(1))
 print(percent.round(1))
 
 # ---------- Save the distribution tables ----------
@@ -36,6 +41,7 @@ overall = (df["topic"].value_counts(normalize=True) * 100).round(1)
 overall.to_csv("results/topic_distribution_overall.csv")
 counts.to_csv("results/character_topic_counts.csv")
 percent.round(1).to_csv("results/character_topic_percent.csv")
+topic_share.round(1).to_csv("results/character_share_of_topic.csv")
 
 # ---------- TF-IDF part 1: count words per topic ----------
 
@@ -86,6 +92,7 @@ with pd.ExcelWriter("results/analysis_results.xlsx") as writer:
     overall.to_excel(writer, sheet_name="Overall distribution")
     counts.to_excel(writer, sheet_name="Counts by character")
     percent.round(1).to_excel(writer, sheet_name="Percent by character")
+    topic_share.round(1).to_excel(writer, sheet_name="Character share of topic")
     tfidf_df.to_excel(writer, sheet_name="TF-IDF top 10", index=False)
 
 # ---------- Save each topic's lines for the LLM summaries ----------
