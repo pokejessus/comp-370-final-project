@@ -22,7 +22,7 @@ MIN_LINES_PER_CHAR = 300
 SAMPLE_PER_CHAR = 350   # 350 per character = 1,400 total (safe buffer >= 300)
 OPEN_CODE_PER_CHAR = 100
 MIN_WORDS = 3
-RANDOM_SEED = 42
+RANDOM_SEED = 666
 
 # We picked these trivial words, otherwise picking sentences above a threshold would exclude too many relevent sentences
 TRIVIAL_EXACT = {
